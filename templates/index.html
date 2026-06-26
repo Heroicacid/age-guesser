@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Website</title>
+</head>
+<body>
+<!--    we use some specific syntax of Jinja (a templating language built it flask. it can be used in template files
+like html and by using its syntax, we specify which parts of the template are to be a python code)
+we add curly braces to make some parts code, python code-->
+    <h1>Hello, World!</h1>
+    <h2>{{5 * 6}}</h2>
+<!--    in the server.py, we created a var named random_num so we can generate a random number
+and in the render_template, we have given a kwarg, naming it "num", the render_template is gonna pass
+the kwarg we have given it to html file. so we use its kwarg name (num) in here to render it in our html-->
+    <h3>Random Number: {{ num }}</h3>
+<!--    here if we want to pass a parameter into our function, because in the url_for method
+you see we don't consider the parameters of the function. so we specify what input should be passed in by specifying it in server.py
+and then use it here to give it a value. it adds the num value to the route-->
+    <a href="{{ url_for('get_blog', num= 3) }}">Go to blog</a>
+
+</body>
+<footer>
+    <p>Copyright {{year}}. Built By Dana Karimi at home.</p>
+</footer>
+</html>

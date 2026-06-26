@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blogs</title>
+</head>
+<body>
+<!--here if we want to type a python code which is multiline, we have to mark each line as you see and end it at the end, as you see-->
+    {% for blog in posts: %}
+        {% if blog["id"] == 2 %}
+            <h1>{{ blog["title"] }}</h1>
+            <h2>{{ blog["subtitle"] }}</h2>
+        {% endif %}
+    {% endfor %}
+</body>
+</html>
